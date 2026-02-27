@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Aplikasi</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #e6e2df;
+        }
+        .wrap{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .welcome{
+            margin-bottom: 30px;
+            color: #8c6b5c;
+            font-size: 45px;
+        }
+        .card{
+            background: #fff;
+            padding: 50px 40px;
+            border-radius: 20px;
+            border: 2px solid #8c6b5c;
+            width: 350px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(140, 107, 92, 0.4);
+        }
+        .card h1{
+            margin: 0;
+            color: #8c6b5c;
+            font-size: 25px;
+        }
+        .card h2{
+            margin: 10px 0 5px;
+            color: #8c6b5c;
+            letter-spacing: 2px;
+        }
+        .card p{
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+        .card input{
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 14px;
+        }
+        .card input:focus{
+            border: 1px solid #8c6b5c;
+            box-shadow: 0 0 5px rgba(140, 107, 92, 0.4);
+        }
+        .card button{
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: none;
+            background: #8c6b5c;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .card button:hover{
+            background: #6f5447;
+        }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1 class="welcome">Selamat Datang di FIX-IN</h1>
+<div class="card">  
+        <h2>LOGIN</h2>
+        <p>Silahkan masukkan Username dan Password anda</p>
+        <form action="proses_login.php" method="post">
+            <input type="text" name="username" placeholder="username" required><br><br>
+            <input type="password" name="password" placeholder="password" required><br><br>
+            <button type="submit"> LOGIN </button>
+        </form>   
+    </div>
+</div>    
+</body>
+</html>
